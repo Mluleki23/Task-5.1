@@ -1,0 +1,84 @@
+/* Page background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card container */
+.dev-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  width: 340px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.dev-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Avatar styling */
+.dev-card img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: border-color 0.3s ease;
+}
+
+
+
+/* Title */
+.dev-card h2 {
+  margin: 0 0 8px;
+  color: #333;
+  font-size: 1.5em;
+}
+
+/* Paragraphs */
+.dev-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Email link */
+.dev-card a {
+  color: blue;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.dev-card a:hover {
+  text-decoration: underline;
+}
+
+/* Skills badge styling */
+.dev-card p strong {
+  color: #333;
+}
+
+.dev-card p:nth-child(7) { /* Skills paragraph */
+  margin-top: 12px;
+}
+
+.dev-card p:nth-child(7) strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.dev-card p:nth-child(7) {
+  background: #f7f9fc;
+  border-radius: 8px;
+  padding: 8px;
+}
